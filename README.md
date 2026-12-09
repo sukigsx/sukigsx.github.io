@@ -26,6 +26,13 @@ Una herramienta interactiva para la terminal de Linux que automatiza la descarga
 
 [Mas informacion del script](https://github.com/sukigsx/DescargarYT)
 
+## ComprimirVideos
+
+🚀 Compresor de videos.
+Una herramienta interactiva en Bash para comprimir, reescalar y renombrar colecciones de vídeos de forma masiva aprovechando la aceleración por hardware (GPU) disponible en el equipo.
+
+[Mas informacion del script](https://github.com/sukigsx/ComprimirVideos)
+
 
 ## CronManager
 
