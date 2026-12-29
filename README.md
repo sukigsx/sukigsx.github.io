@@ -3,13 +3,13 @@ Buenas a todos, en esta pagina encontraras scripts desarrollados en Bash, los cu
 
 Espero os gusten y que os sean utiles para realizar vuestras tareas y gestiones.
 
-## Ejecutar_scripts
+## ControlScripts
 
-🐧 El script proporcionado es una herramienta interactiva que permite a los usuarios ejecutar scripts Bash almacenados en un directorio específico.
+🐧 Es un gestor interactivo en Bash diseñado para centralizar, organizar y ejecutar tus scripts de terminal rápidamente desde cualquier ubicación.
 
 Tambien permite la instalacion de los script de SUKIGSX, alojados en este repositorio.
 
-[Mas informacion del script](https://github.com/sukigsx/ejecutar_scripts)
+[Mas informacion del script](https://github.com/sukigsx/ControlScripts)
 
 ## ControlAplicacionesLinux
 
